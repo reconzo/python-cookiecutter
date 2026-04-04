@@ -1,0 +1,10 @@
+{
+    "project_name": "reconzo-basic-python-project",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace('-', '_') }}",
+    "project_short_description": "Python Boilerplate contains all the boilerplate you need to create a Python package.",
+    "project_version": "0.1.0",
+    "author": "Abhijith Nayak",
+    "email": "abhijith@reconzo.com",
+    "use_pytest": "y",
+    "license": "No License"
+}

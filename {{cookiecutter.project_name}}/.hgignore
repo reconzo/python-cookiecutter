@@ -1,0 +1,15 @@
+# use glob syntax.
+syntax: glob
+
+*.log
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/*
+.ruff_cache/*
+.pytest_cache/*
+secrets/*
+do_not_track/*
+dist/*
+.DS_Store
+.coverage
