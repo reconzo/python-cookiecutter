@@ -13,3 +13,7 @@ do_not_track/*
 dist/*
 .DS_Store
 .coverage
+.venv/*
+.pdm-python
+.pdm-build/*
+
