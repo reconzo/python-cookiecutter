@@ -8,24 +8,13 @@ license = { text = "{{cookiecutter.license}}" }
 authors = [
   { name = "{{cookiecutter.author}}", email = "{{cookiecutter.email}}" }
 ]
-dependencies = [
-  "python-json-logger>=4.1.0",
-  "pyyaml>=6.0.3",
-]
-
-
-
-[dependency-groups]
-dev = [
-  "mypy>=1.20",
-  "pytest>=9.0",
-  "pytest-cov>=7.1",
-  "ruff>=0.15",
-]
 
 [build-system]
 requires = ["pdm-backend"]
 build-backend = "pdm.backend"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 [tool.coverage.run]
 branch = true
@@ -57,8 +46,6 @@ respect-source-order = true
 name = "reconzo"
 url = "https://${PRIVATE_PYPI_USERNAME}:${PRIVATE_PYPI_PASSWORD}@repo.reconzo.in"
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 88
