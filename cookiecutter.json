@@ -6,5 +6,5 @@
     "author": "Abhijith Nayak",
     "email": "abhijith@reconzo.com",
     "use_pytest": "y",
-    "license": '"{text = \\"No License\\"}"'
+    "license": "LicenseRef-All-Rights-Reserved"
 }
