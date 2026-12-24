@@ -33,12 +33,6 @@ subprocess.run(
         "sphinx-autobuild",
     ]
 )
-subprocess.run(
-    [
-        "pdm",
-        "install",
-    ]
-)
 
 subprocess.run(
     [
