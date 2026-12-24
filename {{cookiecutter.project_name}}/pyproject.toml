@@ -13,49 +13,5 @@ authors = [
 requires = ["pdm-backend"]
 build-backend = "pdm.backend"
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-
-[tool.coverage.run]
-branch = true
-parallel = true
-source = ["src/", "tests/"]
-
-[tool.coverage.report]
-show_missing = true
-skip_covered = true
-fail_under = 50
-exclude_also = [
-  "if TYPE_CHECKING:",
-  "if typing.TYPE_CHECKING:",
-  "@overload",
-  "@typing.overload",
-  "class .*\\bProtocol\\):",
-  "@(abc\\.)?abstractmethod",
-  "raise NotImplementedError",
-  "\\.\\.\\.",
-]
-
 [tool.pdm]
 distribution = true
-
-[tool.pdm.resolution]
-respect-source-order = true
-
-[[tool.pdm.source]]
-name = "reconzo"
-url = "https://${PRIVATE_PYPI_USERNAME}:${PRIVATE_PYPI_PASSWORD}@repo.reconzo.in"
-
-
-[tool.ruff]
-line-length = 88
-
-[tool.ruff.lint]
-select = [
-  "E",  # pycodestyle errors
-  "W",  # pycodestyle warnings
-  "F",  # Pyflakes
-  "I",  # isort
-  "B",  # flake8-bugbear
-  "UP",  # pyupgrade
-]
