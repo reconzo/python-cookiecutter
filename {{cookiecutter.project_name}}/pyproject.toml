@@ -42,11 +42,6 @@ distribution = true
 [tool.pdm.resolution]
 respect-source-order = true
 
-[[tool.pdm.source]]
-name = "reconzo"
-url = "https://${PRIVATE_PYPI_USERNAME}:${PRIVATE_PYPI_PASSWORD}@repo.reconzo.in"
-
-
 [tool.ruff]
 line-length = 88
 
